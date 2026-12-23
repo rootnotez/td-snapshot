@@ -17,6 +17,7 @@ Matching is by hash, not by the running build. A DAT saved under an older build 
 | Build | Captured | OS | Op types | Templates (distinct) | Skipped | Failed | Changes from the previous build |
 |---|---|---|---|---|---|---|---|
 | 2025.33230 | 2026-10-18 | macOS | 688 | 64 (62) | 165 | 21 | First record |
+| 2025.33550 | 2026-12-23 | macOS | 690 | 64 (62) | 165 | 21 | None: all 64 templates are identical. Two new op types (`colormixPOP`, `delaunayPOP`), neither with a default DAT text |
 
 - **Skipped** types are never created by the capture: hardware/device I/O, network listeners, file writers, window and engine processes (see `SKIP` and `ALLOW` in `capture_td.py`). Their templates, if they have any, are not recorded, so their DATs are always shown in full.
 - **Failed** types can't be created from Python on that build (legacy operators such as `svgTOP` or `bandeqCHOP`).

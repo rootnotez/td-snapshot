@@ -1,6 +1,6 @@
 td-snapshot — source file checksums
 
-core.py:                       v3.2.0    908c0cf6bf3e6b4118a2158f40b74c8c2717eb3d6c169a45b959a3d6c0c9cc6f
+core.py:                       v3.2.1    75e9b76e3141c71b12ce1f36d832989e77fb029b26dcd70f9a1941371efb5c1d
 quickpaste_runner.py:          v1.0.0    483271940e07bb28d1b4f896443f8b6034e5edea57ed352887f31bce7e04eb91
 tox_runner_copy.py:            v1.1.0    586c76ee733c52a5aa290bc43e16338d70a086ddc1a61c850f6ac20c58d47547
 tox_runner_inspect.py:         v1.1.0    f808762beabefaf78f5bb0933fd03bbf5cd21a0543698a10f23e349427fb9a1d
@@ -11,12 +11,12 @@ toetools:                      git+https://github.com/rootnotez/toetools@v0.6.0
 
 td-snapshot — binary artifact checksum
 
-td-snapshot.tox:               1eb334172a8414b2259b66a39c7746d77623d3c8e995a6b40cb8a535f099f745
+td-snapshot.tox:               4429c235624078f9b2388d35d529b4b08b1188e52c4290c7523b61c86b9eda69
 
-td-snapshot — toeexpand toolchain (TouchDesigner 2025.33230)
+td-snapshot — toeexpand toolchain (TouchDesigner 2025.33550)
 
-toeexpand:                     24a699f0d4d01f5b4db81b50ef15d619e6deefd1c8d37b766861a679e3b490a0
-toecollapse:                   ac5265cf9c4134fa6ce6d9d527604b4bcdbd8ab8345aeac44a9b4d3d53e24611
-libUT.dylib:                   3250b64221f014ad51c4634b01f907570b1c45e39e90de5285ae781a4654dd45
-libtools.dylib:                c4f775ab68b53073c96ce63e5fef976e8bf1df9e8e27fcc6dc50e74cad5658f7
-libAV.dylib:                   8125b1a2ab52ae51f45132208d36a7d8bbe35b5c126ae24513315dcc9acd7d72
+toeexpand:                     64c7095dba3fbd7d49aeeb6677af42b39bc6076c7bea2a681408842f224108b9
+toecollapse:                   dd49deb38129562ac2cb46b1454cd70c6f6891fda11d3e8cf49a10383443f3aa
+libUT.dylib:                   637bfc128ec252dfbe8fbcffdfc698bfd49bbb693556d5df64b19e68f3f39723
+libtools.dylib:                b42e80e1bda107b6857f7db3d241b06c91fd9072086c66cf0427f28051dd9be8
+libAV.dylib:                   212245f48216ea5f187403f7dfcfa7d2a524861451e559b2691c3dda72d293cf
