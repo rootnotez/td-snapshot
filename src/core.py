@@ -1,10 +1,10 @@
-# core.py v3.2.0 | sha256:908c0cf6bf3e6b4118a2158f40b74c8c2717eb3d6c169a45b959a3d6c0c9cc6f
+# core.py v3.2.1 | sha256:75e9b76e3141c71b12ce1f36d832989e77fb029b26dcd70f9a1941371efb5c1d
 import hashlib
 import re
 
 # Snapshot script version, surfaced in the output preamble. Synced from the
 # `core.py` entry in src/versions.txt by scripts/stamp.sh — do not edit by hand.
-VERSION = '3.2.0'
+VERSION = '3.2.1'
 
 def op_display_type(o):
     return '{} {}'.format(o.label, o.family)
@@ -31,7 +31,7 @@ def _flag_applies(o, families):
 
 # BEGIN GENERATED DAT TEMPLATES
 # Default DAT texts TouchDesigner creates, keyed by the first 16 hex chars of
-# the sha256 of the text (\r\n normalised to \n). Builds: 2025.33230.
+# the sha256 of the text (\r\n normalised to \n). Builds: 2025.33230, 2025.33550.
 # Generated from dat-templates/*.json by scripts/dat_templates.py gen-core.
 _DAT_TEMPLATES = {
     '048965a931724b49': 'tcpipDAT callbacks',
